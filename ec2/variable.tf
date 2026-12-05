@@ -41,3 +41,9 @@ variable "instance_name" {
   type        = string
   default     = "workshop-jenkins"
 }
+
+variable "ecr_repository_arn" {
+  description = "ecr_repository_arn."
+  type        = string
+  default     = "team-20"
+}

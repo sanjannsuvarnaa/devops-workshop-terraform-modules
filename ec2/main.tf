@@ -77,6 +77,7 @@ resource "aws_instance" "this" {
 
   tags = {
     Name = var.instance_name
+    ecr_repository_arn=var.ecr_repository_arn
   }
 }
 
